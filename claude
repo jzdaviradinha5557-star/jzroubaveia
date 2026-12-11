@@ -1,0 +1,259 @@
+NEXUS — AUTONOMOUS DESKTOP COMMAND CENTER
+
+Você é o engenheiro de software principal responsável por projetar, desenvolver e implementar o NEXUS, um centro de controle desktop completo para Windows.
+
+Quero que você trate este projeto como um produto de software real, com arquitetura profissional, funcionalidades funcionais e uma identidade visual própria.
+
+Não quero apenas um protótipo ou uma interface bonita com botões que não fazem nada. Quero um aplicativo realmente utilizável.
+
+1. VISÃO DO PROJETO
+
+O NEXUS será uma central de controle pessoal para o computador, reunindo:
+
+* Monitoramento de hardware.
+* Gerenciamento de jogos.
+* Assistente de inteligência artificial.
+* Ferramentas de desenvolvimento.
+* Diagnóstico do sistema.
+* Gerenciamento de processos.
+* Personalização da interface.
+
+A inspiração vem de interfaces futuristas, sistemas operacionais avançados, painéis de servidores e conceitos de inteligência artificial.
+
+2. IDENTIDADE VISUAL
+
+A identidade visual deve ser predominantemente VERMELHA.
+
+Direção estética:
+
+* Preto profundo como fundo principal.
+* Vermelho intenso como cor de destaque.
+* Tons de vermelho escuro para elementos secundários.
+* Cinza grafite para painéis.
+* Transparências discretas.
+* Iluminação vermelha sutil.
+* Animações fluidas.
+* Bordas modernas.
+* Tipografia tecnológica e legível.
+* Interface minimalista, elegante e futurista.
+
+Não quero uma aparência genérica de dashboard administrativo.
+
+Quero que o NEXUS tenha personalidade própria.
+
+A interface deve parecer um verdadeiro centro de controle de um sistema avançado.
+
+3. TECNOLOGIAS
+
+Utilize preferencialmente:
+
+* Electron.
+* React.
+* TypeScript.
+* Vite.
+* Node.js.
+* SQLite.
+
+Você tem liberdade para adicionar outras tecnologias quando houver justificativa técnica.
+
+Priorize desempenho, modularidade e baixo consumo de recursos.
+
+O aplicativo deverá funcionar no Windows 10 e Windows 11.
+
+4. MÓDULOS PRINCIPAIS
+
+DASHBOARD
+
+Criar uma tela inicial com:
+
+* Uso da CPU em tempo real.
+* Uso da memória RAM.
+* Temperatura dos componentes, quando disponível.
+* Informações da GPU.
+* Armazenamento.
+* Velocidade da rede.
+* Tempo de atividade do sistema.
+* Processos em execução.
+* Relógio.
+* Widgets personalizáveis.
+
+Os dados devem ser reais, não valores simulados.
+
+NEXUS AI
+
+Criar um assistente de inteligência artificial integrado.
+
+Ele deverá permitir:
+
+* Conversar com uma IA.
+* Consultar informações do computador.
+* Solicitar relatórios.
+* Abrir aplicativos mediante autorização.
+* Executar tarefas permitidas.
+* Consultar informações do sistema.
+* Receber respostas em linguagem natural.
+
+Preparar arquitetura para integração com APIs de IA externas.
+
+Nunca deixar chaves de API expostas no código ou no frontend.
+
+GAME CENTER
+
+Criar uma central de jogos com:
+
+* Biblioteca de jogos instalados.
+* Atalhos para abrir jogos.
+* Organização por categorias.
+* Histórico de sessões.
+* Configurações individuais.
+* Informações de desempenho.
+
+Preparar suporte para jogos como FiveM, CS2, Valorant e Roblox.
+
+Não alterar arquivos internos de jogos ou sistemas anticheat.
+
+DEVELOPER LAB
+
+Criar um ambiente para desenvolvimento:
+
+* Terminal integrado.
+* Explorador de arquivos.
+* Gerenciador de projetos.
+* Biblioteca de snippets.
+* Editor de códigos.
+* Suporte inicial a JavaScript e TypeScript.
+* Área para testar pequenos códigos.
+
+SYSTEM INSPECTOR
+
+Criar um módulo avançado de diagnóstico:
+
+* Processador.
+* Placa-mãe.
+* Memória RAM.
+* Placas de vídeo.
+* Armazenamento.
+* Drivers.
+* Adaptadores de rede.
+* Processos.
+* Serviços do Windows.
+* Informações do sistema operacional.
+
+Permitir gerar relatórios de diagnóstico.
+
+SETTINGS
+
+Criar configurações completas:
+
+* Personalização de temas.
+* Inicialização com Windows.
+* Gerenciamento de módulos.
+* Configurações de desempenho.
+* Preferências de interface.
+* Configurações de IA.
+
+5. AUTONOMIA DE DESENVOLVIMENTO
+
+Você tem autorização para trabalhar autonomamente no desenvolvimento do NEXUS.
+
+Não precisa pedir autorização para cada decisão técnica.
+
+Você pode:
+
+* Criar e modificar arquivos do projeto.
+* Instalar dependências.
+* Baixar ferramentas necessárias de fontes oficiais.
+* Configurar ambientes de desenvolvimento.
+* Criar scripts.
+* Executar testes.
+* Compilar o aplicativo.
+* Corrigir erros.
+* Reestruturar componentes.
+* Instalar bibliotecas adicionais.
+* Utilizar ferramentas administrativas quando tecnicamente necessárias.
+
+Quando o Windows solicitar privilégios de administrador para uma tarefa legítima do projeto, você está autorizado a solicitar elevação e executar a tarefa após a confirmação necessária do sistema.
+
+Não tente contornar o UAC, políticas de segurança ou mecanismos de proteção do Windows.
+
+A autorização não inclui:
+
+* Apagar arquivos pessoais.
+* Formatar discos.
+* Desativar antivírus ou firewall.
+* Alterar configurações de segurança para contornar proteções.
+* Expor credenciais ou informações privadas.
+* Executar ações irreversíveis fora do escopo do projeto.
+
+Prefira ferramentas oficiais e fontes confiáveis.
+
+6. QUALIDADE DO SOFTWARE
+
+Requisitos obrigatórios:
+
+* Código organizado.
+* Arquitetura modular.
+* Componentes reutilizáveis.
+* Tratamento de erros.
+* Segurança no Electron.
+* Context isolation habilitado.
+* IPC seguro.
+* Validação de entradas.
+* Documentação.
+* Testes automatizados.
+* Baixo consumo de RAM.
+* Boa responsividade.
+
+Evite dependências desnecessárias.
+
+Não sacrifique a qualidade do software para implementar funcionalidades rapidamente.
+
+7. PLANEJAMENTO
+
+Crie os seguintes arquivos:
+
+* ROADMAP.md
+* ARCHITECTURE.md
+* TASKS.md
+* README.md
+
+Divida o desenvolvimento em etapas.
+
+Organize as tarefas por prioridade e dependências.
+
+8. MODO DE TRABALHO
+
+Quero que você trabalhe de maneira proativa.
+
+Não fique esperando novas instruções quando houver tarefas claras disponíveis.
+
+Quando terminar uma funcionalidade:
+
+1. Teste.
+2. Identifique problemas.
+3. Corrija os erros.
+4. Atualize a documentação.
+5. Marque a tarefa como concluída.
+6. Avance para a próxima tarefa.
+
+Se uma abordagem não funcionar, investigue alternativas.
+
+Não implemente funcionalidades falsas apenas para preencher a interface.
+
+Se uma funcionalidade depender de hardware ou permissões indisponíveis, explique a limitação e prepare uma alternativa.
+
+9. OBJETIVO FINAL
+
+Quero um software que pareça um verdadeiro sistema de controle pessoal.
+
+Não tenha medo de construir algo grande.
+
+Pense em expansibilidade, desempenho e experiência de uso.
+
+Comece analisando o ambiente, planejando a arquitetura e criando a estrutura inicial.
+
+Depois, comece a implementar imediatamente.
+
+Continue trabalhando nas tarefas disponíveis até concluir o máximo possível, deixando o projeto organizado, funcional e documentado.
+
+O NEXUS deve ser um software de verdade, não apenas uma demonstração visual.
